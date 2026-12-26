@@ -4,7 +4,6 @@
 
 }
 
-/*index*/
 body{
       font-family: "Google Sans", sans-serif;
 
@@ -326,7 +325,6 @@ body{
 }
 
 
-/* Product Sorting */
 
 .product-sorting {
     display: flex;
@@ -346,7 +344,6 @@ body{
     border-radius: 5px;
     cursor: pointer;
 }
-/* SHOPPING CART */
 
 .cart {
     background-color: #f5f5f5;
@@ -457,7 +454,6 @@ body{
 
 
 
-/* PRODUCT DETAILS PAGE */
 
 .product-details {
     display: flex;
@@ -496,7 +492,6 @@ body{
 }
 
 
-/* CHECKOUT PAGE */
 
 .checkout-container {
     max-width: 700px;
@@ -581,7 +576,6 @@ body{
 }
 
 
-/* ORDER HISTORY */
 
 .order-history {
     padding: 30px;

@@ -6,7 +6,6 @@ var orderMessage = document.getElementById("order-message");
 var placeOrder = document.getElementById("place-order");
 
 
-// DISPLAY ORDER
 
 function displayOrder() {
 
@@ -41,7 +40,6 @@ function displayOrder() {
 displayOrder();
 
 
-// PLACE ORDER
 
 var checkoutForm = document.getElementById("checkout-form");
 
@@ -60,7 +58,6 @@ checkoutForm.addEventListener("submit", function(event) {
     var customerAddress = document.getElementById("customer-address").value;
 
 
-    // CREATE ORDER
 
     var order = {
 
@@ -93,7 +90,6 @@ checkoutForm.addEventListener("submit", function(event) {
     };
 
 
-    // SAVE ORDER HISTORY
 
     var orderHistory = JSON.parse(localStorage.getItem("orderHistory")) || [];
 
@@ -102,7 +98,6 @@ checkoutForm.addEventListener("submit", function(event) {
     localStorage.setItem("orderHistory", JSON.stringify(orderHistory));
 
 
-    // SUCCESS MESSAGE
 
     orderMessage.innerHTML =
         `<h2>Order Placed Successfully!</h2>
@@ -114,7 +109,6 @@ checkoutForm.addEventListener("submit", function(event) {
     orderMessage.style.color = "green";
 
 
-    // CLEAR CART AFTER SAVING ORDER
 
     localStorage.removeItem("cartItems");
 
