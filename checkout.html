@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nostra - Checkout</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>Nostra</h1>
+
+        <div class="navbar-links">
+            <p><a href="index.html">Home</a></p>
+            <p><a href="collection.html">Collection</a></p>
+            <p><a href="contact.html">Contact</a></p>
+        </div>
+    </nav>
+
+
+    <div class="checkout-container">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-form">
+
+            <h2>Customer Details</h2>
+
+            <form id="checkout-form">
+
+                <label>Full Name</label>
+                <input type="text" id="customer-name"
+                    placeholder="Enter your name" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="customer-phone"
+                    placeholder="Enter 10 digit phone number"
+                    pattern="[0-9]{10}" required>
+
+                <label>Email Address</label>
+                <input type="email" id="customer-email"
+                    placeholder="Enter your email" required>
+
+                <label>Delivery Address</label>
+                <textarea id="customer-address"
+                    placeholder="Enter your delivery address"
+                    required></textarea>
+
+
+                <div class="order-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div id="checkout-items"></div>
+
+                    <h3>
+                        Total: ₹<span id="checkout-total">0</span>
+                    </h3>
+
+                </div>
+
+                <button type="submit" id="place-order">
+                    Place Order
+                </button>
+
+            </form>
+
+            <p id="order-message"></p>
+
+            <br>
+
+            <a href="collection.html">Continue Shopping</a>
+
+        </div>
+
+    </div>
+
+
+    <script src="checkout.js"></script>
+
+</body>
+</html>
